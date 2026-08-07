@@ -12,7 +12,7 @@ import csv
 import json
 import logging
 
-file_path = "test/Python_Practice1_Data.json"
+file_path = "test/data/Python_Practice1_Data.json"
 
 logging.basicConfig(level = logging.INFO, format = "%(levelname)s: %(message)s")
 logger = logging.getLogger(__name__)

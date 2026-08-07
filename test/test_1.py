@@ -7,7 +7,7 @@
 
 import json # json 불러오기
 
-file_path = "test/Python_Practice1_Data.json"
+file_path = "test/data/Python_Practice1_Data.json"
 
 # (1)
 try:
